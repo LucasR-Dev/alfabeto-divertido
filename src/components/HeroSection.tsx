@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ShoppingCart, Sparkles, Star } from "lucide-react";
 import capaAbc from "@/assets/capa-abc.png";
 
-const PAYMENT_URL = "https://buy.braip.com/checkout/plapzq6z/chez0zpp?currency=BRL";
+const PAYMENT_URL = "https://pay.cakto.com.br/39decfg_1454287";
 
 const HeroSection = () => {
   return (
