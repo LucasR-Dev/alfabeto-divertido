@@ -28,7 +28,7 @@ const PrivacyPolicy = () => {
           </li>
           <li>
             <strong className="text-foreground">Pagamento:</strong> processado
-            pela Cakto, conforme a política da plataforma. Este site não
+            pela Braip, conforme a política da plataforma. Este site não
             armazena dados de cartão.
           </li>
           <li>
@@ -109,7 +109,7 @@ const PrivacyPolicy = () => {
       <LegalSection title="7. Compartilhamento">
         <p>
           Compartilhamos dados com os serviços necessários para vender,
-          entregar, hospedar e anunciar o produto, incluindo Cakto, Meta e
+          entregar, hospedar e anunciar o produto, incluindo Braip, Meta e
           Lovable, ou quando a lei exigir. Não vendemos seus dados. Alguns
           desses serviços podem tratar dados fora do Brasil.
         </p>
