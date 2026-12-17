@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ShoppingCart, ArrowUp } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const PAYMENT_URL = "https://pay.cakto.com.br/39decfg_1454287";
 
@@ -42,12 +43,18 @@ const Footer = () => {
             </div>
 
             <div className="flex items-center gap-6 text-sm text-muted-foreground">
-              <a href="#" className="hover:text-foreground transition-colors">
+              <Link
+                to="/termos"
+                className="hover:text-foreground transition-colors"
+              >
                 Termos de Uso
-              </a>
-              <a href="#" className="hover:text-foreground transition-colors">
+              </Link>
+              <Link
+                to="/privacidade"
+                className="hover:text-foreground transition-colors"
+              >
                 Política de Privacidade
-              </a>
+              </Link>
               <a
                 href="#suporte"
                 className="hover:text-foreground transition-colors"
