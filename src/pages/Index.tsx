@@ -1,4 +1,5 @@
 import HeroSection from "@/components/HeroSection";
+import ProductPreviewSection from "@/components/ProductPreviewSection";
 import BenefitsSection from "@/components/BenefitsSection";
 import PriceSection from "@/components/PriceSection";
 import SupportSection from "@/components/SupportSection";
@@ -9,6 +10,7 @@ const Index = () => {
   return (
     <main className="min-h-screen">
       <HeroSection />
+      <ProductPreviewSection />
       <BenefitsSection />
       <PriceSection />
       <SupportSection />
