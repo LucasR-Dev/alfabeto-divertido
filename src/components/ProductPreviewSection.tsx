@@ -6,6 +6,8 @@ import paginaJacare from "@/assets/pagina-jacare.jpg.asset.json";
 import paginaMacaco from "@/assets/pagina-macaco.jpg.asset.json";
 import paginaTartaruga from "@/assets/pagina-tartaruga.jpg.asset.json";
 
+const ASSET_ORIGIN = "https://alfabeto-aventura-animal.lovable.app";
+
 const pages = [
   { image: paginaAviao, title: "A de Avião" },
   { image: paginaElefante, title: "E de Elefante" },
@@ -42,7 +44,7 @@ const ProductPreviewSection = () => {
               className="group bg-card p-2 sm:p-3 rounded-2xl border border-border/70 shadow-card overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-playful"
             >
               <img
-                src={page.image.url}
+                src={`${ASSET_ORIGIN}${page.image.url}`}
                 alt={`Página para colorir: ${page.title}`}
                 className="w-full h-auto block rounded-xl border border-border/60"
                 loading="lazy"
