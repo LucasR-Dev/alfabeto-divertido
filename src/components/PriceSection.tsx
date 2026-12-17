@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ShoppingCart, Check, Sparkles } from "lucide-react";
 
-const PAYMENT_URL = "https://pay.cakto.com.br/39decfg_1454287";
+const PAYMENT_URL = "https://pay.braip.co/checkout/plakjrmg/che5wdvn?currency=BRL";
 
 const PriceSection = () => {
   return (
