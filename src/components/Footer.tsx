@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ShoppingCart, ArrowUp } from "lucide-react";
 import { Link } from "react-router-dom";
 
-const PAYMENT_URL = "https://pay.cakto.com.br/39decfg_1454287";
+const PAYMENT_URL = "https://pay.braip.co/checkout/plakjrmg/che5wdvn?currency=BRL";
 
 const Footer = () => {
   const scrollToTop = () => {
