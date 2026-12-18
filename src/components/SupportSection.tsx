@@ -37,8 +37,8 @@ const SupportSection = () => {
             <h3 className="text-lg font-bold text-foreground mb-2">
               Horário de Atendimento
             </h3>
-            <p className="text-muted-foreground mb-3">Segunda a Sexta</p>
-            <p className="text-foreground font-medium">9h às 18h</p>
+            <p className="text-muted-foreground mb-3">Todos os dias</p>
+            <p className="text-foreground font-medium">24 horas</p>
           </div>
         </div>
       </div>
