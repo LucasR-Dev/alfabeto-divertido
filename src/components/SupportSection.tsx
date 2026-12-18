@@ -1,4 +1,4 @@
-import { Mail, Clock, MessageCircle } from "lucide-react";
+import { Mail, Clock } from "lucide-react";
 
 const SupportSection = () => {
   return (
@@ -29,25 +29,6 @@ const SupportSection = () => {
             >
               abcparacolorir@gmail.com
             </a>
-          </div>
-          <div className="bg-background rounded-2xl p-6 text-center shadow-card hover:shadow-playful transition-all duration-300 w-full md:w-1/2">
-            <div className="w-14 h-14 bg-rainbow-green/10 rounded-xl flex items-center justify-center mx-auto mb-4">
-              <MessageCircle className="w-7 h-7 text-rainbow-green" />
-            </div>
-            <h3 className="text-lg font-bold text-foreground mb-2">WhatsApp</h3>
-            <p className="text-muted-foreground mb-3">
-              Atendimento rápido
-            </p>
-            <a
-              href={`https://wa.me/5533991360469?text=${encodeURIComponent("quero adquirir o abc para colorir")}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-rainbow-green px-4 py-3 text-primary-foreground font-bold shadow-card hover:opacity-90 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rainbow-green focus-visible:ring-offset-2"
-            >
-              <MessageCircle className="h-5 w-5" aria-hidden="true" />
-              Falar no WhatsApp
-            </a>
-            <p className="text-muted-foreground text-sm mt-3">(33) 99136-0469</p>
           </div>
           <div className="bg-background rounded-2xl p-6 text-center shadow-card hover:shadow-playful transition-all duration-300 w-full md:w-1/2">
             <div className="w-14 h-14 bg-rainbow-yellow/10 rounded-xl flex items-center justify-center mx-auto mb-4">
